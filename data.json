@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T07:28:43.181022+00:00",
+ "generated": "2026-12-09T06:31:41.776440+00:00",
  "investors": [
   {
    "id": "buffett",
@@ -25,7 +25,7 @@
      "value": 75901188420,
      "shares": 227917808,
      "since": "",
-     "price": 349.46
+     "price": 354.05
     },
     {
      "ticker": "AXP",
@@ -35,7 +35,7 @@
      "value": 46104813870,
      "shares": 151610700,
      "since": "",
-     "price": 308.43
+     "price": 309.88
     },
     {
      "ticker": "KO",
@@ -45,7 +45,7 @@
      "value": 34432000000,
      "shares": 400000000,
      "since": "",
-     "price": 96.34
+     "price": 97.05
     },
     {
      "ticker": "GOOGL",
@@ -55,7 +55,7 @@
      "value": 27110464741,
      "shares": 78791167,
      "since": "",
-     "price": 287.75
+     "price": 284.55
     },
     {
      "ticker": "BAC",
@@ -75,7 +75,7 @@
      "value": 17230393553,
      "shares": 84375856,
      "since": "",
-     "price": 212.02
+     "price": 212.45
     },
     {
      "ticker": "OXY",
@@ -85,7 +85,7 @@
      "value": 14656559963,
      "shares": 264941431,
      "since": "",
-     "price": 54.56
+     "price": 54.42
     },
     {
      "ticker": "MCO",
@@ -95,7 +95,7 @@
      "value": 11203286284,
      "shares": 24669778,
      "since": "",
-     "price": 496.95
+     "price": 503.53
     },
     {
      "ticker": "CB",
@@ -105,7 +105,7 @@
      "value": 11139546771,
      "shares": 34249183,
      "since": "",
-     "price": 378.46
+     "price": 378.93
     },
     {
      "ticker": "GOOG",
@@ -115,7 +115,7 @@
      "value": 9264186660,
      "shares": 27188433,
      "since": "",
-     "price": 283.98
+     "price": 280.06
     },
     {
      "ticker": "KHC",
@@ -125,7 +125,7 @@
      "value": 7398423065,
      "shares": 325634818,
      "since": "",
-     "price": 25.68
+     "price": 25.34
     },
     {
      "ticker": "DAL",
@@ -135,7 +135,7 @@
      "value": 5378997000,
      "shares": 64450000,
      "since": "",
-     "price": 80.61
+     "price": 79.44
     },
     {
      "ticker": "DVA",
@@ -145,7 +145,7 @@
      "value": 5019719296,
      "shares": 28697229,
      "since": "",
-     "price": 159.57
+     "price": 159.78
     },
     {
      "ticker": "SIRI",
@@ -155,7 +155,7 @@
      "value": 3230008188,
      "shares": 124807117,
      "since": "",
-     "price": 33.1
+     "price": 32.29
     },
     {
      "ticker": "LEN",
@@ -165,7 +165,7 @@
      "value": 2124149633,
      "shares": 26034436,
      "since": "",
-     "price": 78.57
+     "price": 76.32
     },
     {
      "ticker": "KR",
@@ -175,7 +175,7 @@
      "value": 2051700000,
      "shares": 35000000,
      "since": "",
-     "price": 70.32
+     "price": 69.51
     },
     {
      "ticker": "VRSN",
@@ -185,7 +185,7 @@
      "value": 1670101573,
      "shares": 5922136,
      "since": "",
-     "price": 326.41
+     "price": 331.19
     },
     {
      "ticker": "LLYVK",
@@ -195,7 +195,7 @@
      "value": 1029599657,
      "shares": 10587143,
      "since": "",
-     "price": 114.29
+     "price": 114.14
     },
     {
      "ticker": "ALLY",
@@ -205,7 +205,7 @@
      "value": 1015740001,
      "shares": 27000000,
      "since": "",
-     "price": 36.7
+     "price": 36.82
     },
     {
      "ticker": "NYT",
@@ -215,7 +215,7 @@
      "value": 1000090000,
      "shares": 15700000,
      "since": "",
-     "price": 72.74
+     "price": 72.96
     },
     {
      "ticker": "",
@@ -235,7 +235,7 @@
      "value": 471930689,
      "shares": 4986588,
      "since": "",
-     "price": 111.62
+     "price": 111.68
     },
     {
      "ticker": "NUE",
@@ -245,7 +245,7 @@
      "value": 369506390,
      "shares": 1580776,
      "since": "",
-     "price": 266.56
+     "price": 263.76
     },
     {
      "ticker": "LPX",
@@ -255,7 +255,7 @@
      "value": 365662388,
      "shares": 5664793,
      "since": "",
-     "price": 78.44
+     "price": 76.71
     },
     {
      "ticker": "COF",
@@ -265,7 +265,7 @@
      "value": 222030500,
      "shares": 1150000,
      "since": "",
-     "price": 177.74
+     "price": 176.17
     }
    ],
    "trades": [
@@ -365,7 +365,7 @@
      "value": 2595471644,
      "shares": 3403317,
      "since": "",
-     "price": 721.14
+     "price": 724.36
     },
     {
      "ticker": "IVV",
@@ -375,7 +375,7 @@
      "value": 1154942390,
      "shares": 1508053,
      "since": "",
-     "price": 724.36
+     "price": 727.56
     },
     {
      "ticker": "NVDA",
@@ -385,7 +385,7 @@
      "value": 613935912,
      "shares": 2688221,
      "since": "",
-     "price": 130.87
+     "price": 129.86
     },
     {
      "ticker": "AVGO",
@@ -395,7 +395,7 @@
      "value": 461725648,
      "shares": 1314746,
      "since": "",
-     "price": 310.22
+     "price": 312.04
     },
     {
      "ticker": "LRCX",
@@ -405,7 +405,7 @@
      "value": 348182821,
      "shares": 1059885,
      "since": "",
-     "price": 190.42
+     "price": 188.965
     },
     {
      "ticker": "AMD",
@@ -415,7 +415,7 @@
      "value": 300580323,
      "shares": 491337,
      "since": "",
-     "price": 428.69
+     "price": 418.96
     },
     {
      "ticker": "AMAT",
@@ -425,7 +425,7 @@
      "value": 288100753,
      "shares": 563379,
      "since": "",
-     "price": 312.06
+     "price": 316.38
     },
     {
      "ticker": "MU",
@@ -435,7 +435,7 @@
      "value": 252557818,
      "shares": 237119,
      "since": "",
-     "price": 678.12
+     "price": 665.15
     },
     {
      "ticker": "NEM",
@@ -445,7 +445,7 @@
      "value": 242638682,
      "shares": 2103682,
      "since": "",
-     "price": 112.52
+     "price": 111.36
     },
     {
      "ticker": "AMZN",
@@ -455,7 +455,7 @@
      "value": 241863857,
      "shares": 970756,
      "since": "",
-     "price": 255.26
+     "price": 259.43
     },
     {
      "ticker": "EWY",
@@ -465,7 +465,7 @@
      "value": 229577895,
      "shares": 1256034,
      "since": "",
-     "price": 144.15
+     "price": 146.53
     },
     {
      "ticker": "APP",
@@ -475,7 +475,7 @@
      "value": 198375307,
      "shares": 683040,
      "since": "",
-     "price": 389.04
+     "price": 433.38
     },
     {
      "ticker": "SHEL",
@@ -485,7 +485,7 @@
      "value": 195929321,
      "shares": 2061329,
      "since": "",
-     "price": 98.96
+     "price": 99.52
     },
     {
      "ticker": "VWO",
@@ -495,7 +495,7 @@
      "value": 188419448,
      "shares": 3176858,
      "since": "",
-     "price": 53.48
+     "price": 53.86
     },
     {
      "ticker": "",
@@ -515,7 +515,7 @@
      "value": 162205259,
      "shares": 1181393,
      "since": "",
-     "price": 94.8
+     "price": 97.18
     },
     {
      "ticker": "QCOM",
@@ -525,7 +525,7 @@
      "value": 161608285,
      "shares": 878115,
      "since": "",
-     "price": 155.93
+     "price": 156.7
     },
     {
      "ticker": "META",
@@ -535,7 +535,7 @@
      "value": 159542501,
      "shares": 220004,
      "since": "",
-     "price": 650.6
+     "price": 660.62
     },
     {
      "ticker": "PBR",
@@ -545,7 +545,7 @@
      "value": 158731418,
      "shares": 7605722,
      "since": "",
-     "price": 16.64
+     "price": 16.35
     },
     {
      "ticker": "GOOGL",
@@ -555,7 +555,7 @@
      "value": 158356971,
      "shares": 460233,
      "since": "",
-     "price": 287.75
+     "price": 284.55
     },
     {
      "ticker": "JNJ",
@@ -565,7 +565,7 @@
      "value": 144953357,
      "shares": 547531,
      "since": "",
-     "price": 267.91
+     "price": 267.84
     },
     {
      "ticker": "MO",
@@ -575,7 +575,7 @@
      "value": 141460936,
      "shares": 2100697,
      "since": "",
-     "price": 79.22
+     "price": 78.95
     },
     {
      "ticker": "IEMG",
@@ -585,7 +585,7 @@
      "value": 133886324,
      "shares": 1649659,
      "since": "",
-     "price": 70.84
+     "price": 71.34
     },
     {
      "ticker": "EOG",
@@ -595,7 +595,7 @@
      "value": 130643181,
      "shares": 948339,
      "since": "",
-     "price": 149.61
+     "price": 149.72
     },
     {
      "ticker": "V",
@@ -605,7 +605,7 @@
      "value": 128554260,
      "shares": 357761,
      "since": "",
-     "price": 433.56
+     "price": 437.47
     }
    ],
    "trades": [
@@ -733,7 +733,7 @@
      "value": 2415946008,
      "shares": 59697208,
      "since": "",
-     "price": 41.75
+     "price": 42.22
     },
     {
      "ticker": "AMZN",
@@ -743,7 +743,7 @@
      "value": 2385104083,
      "shares": 11451981,
      "since": "",
-     "price": 255.26
+     "price": 259.43
     },
     {
      "ticker": "UBER",
@@ -753,7 +753,7 @@
      "value": 2154934398,
      "shares": 29958771,
      "since": "",
-     "price": 63.86
+     "price": 62.38
     },
     {
      "ticker": "MSFT",
@@ -763,7 +763,7 @@
      "value": 2092970053,
      "shares": 5654078,
      "since": "",
-     "price": 458.57
+     "price": 476.88
     },
     {
      "ticker": "QSR",
@@ -773,7 +773,7 @@
      "value": 1673501194,
      "shares": 22645483,
      "since": "",
-     "price": 80.25
+     "price": 79.37
     },
     {
      "ticker": "META",
@@ -783,7 +783,7 @@
      "value": 1522358404,
      "shares": 2660861,
      "since": "",
-     "price": 650.6
+     "price": 660.62
     },
     {
      "ticker": "HHH",
@@ -793,7 +793,7 @@
      "value": 1192581569,
      "shares": 18852064,
      "since": "",
-     "price": 77.03
+     "price": 76.44
     },
     {
      "ticker": "SEG",
@@ -803,7 +803,7 @@
      "value": 107910794,
      "shares": 5023780,
      "since": "",
-     "price": 19.05
+     "price": 18.97
     },
     {
      "ticker": "GOOG",
@@ -813,7 +813,7 @@
      "value": 89421720,
      "shares": 311726,
      "since": "",
-     "price": 283.98
+     "price": 280.06
     },
     {
      "ticker": "HTZ",
@@ -823,7 +823,7 @@
      "value": 70261595,
      "shares": 15241127,
      "since": "",
-     "price": 0.9418
+     "price": 0.9396
     },
     {
      "ticker": "GOOGL",
@@ -833,7 +833,7 @@
      "value": 9310043,
      "shares": 32376,
      "since": "",
-     "price": 287.75
+     "price": 284.55
     }
    ],
    "trades": [
@@ -905,7 +905,7 @@
      "value": 995873920,
      "shares": 2266492,
      "since": "",
-     "price": 481.65
+     "price": 480.19
     },
     {
      "ticker": "V",
@@ -915,7 +915,7 @@
      "value": 809191397,
      "shares": 2251945,
      "since": "",
-     "price": 433.56
+     "price": 437.47
     },
     {
      "ticker": "MA",
@@ -925,7 +925,7 @@
      "value": 805835538,
      "shares": 1461250,
      "since": "",
-     "price": 674.55
+     "price": 677.43
     },
     {
      "ticker": "VEEV",
@@ -935,7 +935,7 @@
      "value": 772240730,
      "shares": 2705345,
      "since": "",
-     "price": 280.92
+     "price": 279.52
     },
     {
      "ticker": "SYK",
@@ -945,7 +945,7 @@
      "value": 735976470,
      "shares": 2672488,
      "since": "",
-     "price": 313.87
+     "price": 305.72
     },
     {
      "ticker": "UBER",
@@ -955,7 +955,7 @@
      "value": 611891721,
      "shares": 8931422,
      "since": "",
-     "price": 63.86
+     "price": 62.38
     },
     {
      "ticker": "CHD",
@@ -965,7 +965,7 @@
      "value": 607398369,
      "shares": 6446597,
      "since": "",
-     "price": 113.58
+     "price": 112.83
     },
     {
      "ticker": "FTNT",
@@ -975,7 +975,7 @@
      "value": 604335183,
      "shares": 3380707,
      "since": "",
-     "price": 168.39
+     "price": 184.555
     },
     {
      "ticker": "YUM",
@@ -985,7 +985,7 @@
      "value": 567458805,
      "shares": 4162086,
      "since": "",
-     "price": 167.26
+     "price": 168.54
     },
     {
      "ticker": "PM",
@@ -995,7 +995,7 @@
      "value": 526531725,
      "shares": 2759311,
      "since": "",
-     "price": 188.94
+     "price": 188.61
     },
     {
      "ticker": "TSM",
@@ -1005,7 +1005,7 @@
      "value": 523436968,
      "shares": 1147410,
      "since": "",
-     "price": 340.8
+     "price": 337.64
     },
     {
      "ticker": "TXN",
@@ -1015,7 +1015,7 @@
      "value": 503167681,
      "shares": 1796450,
      "since": "",
-     "price": 274.31
+     "price": 276.17
     },
     {
      "ticker": "MAR",
@@ -1025,7 +1025,7 @@
      "value": 482966427,
      "shares": 1357906,
      "since": "",
-     "price": 425.82
+     "price": 432.09
     },
     {
      "ticker": "ADP",
@@ -1035,7 +1035,7 @@
      "value": 479074713,
      "shares": 1856447,
      "since": "",
-     "price": 320.56
+     "price": 321.71
     },
     {
      "ticker": "NFLX",
@@ -1045,7 +1045,7 @@
      "value": 475828536,
      "shares": 6838582,
      "since": "",
-     "price": 58.98
+     "price": 59.46
     },
     {
      "ticker": "META",
@@ -1055,7 +1055,7 @@
      "value": 438401042,
      "shares": 604541,
      "since": "",
-     "price": 650.6
+     "price": 660.62
     },
     {
      "ticker": "TJX",
@@ -1065,7 +1065,7 @@
      "value": 432469260,
      "shares": 3268606,
      "since": "",
-     "price": 137.27
+     "price": 136.87
     },
     {
      "ticker": "MSFT",
@@ -1075,7 +1075,7 @@
      "value": 404985840,
      "shares": 789600,
      "since": "",
-     "price": 458.57
+     "price": 476.88
     },
     {
      "ticker": "PG",
@@ -1085,7 +1085,7 @@
      "value": 377443396,
      "shares": 2598041,
      "since": "",
-     "price": 176.77
+     "price": 177.08
     },
     {
      "ticker": "IDXX",
@@ -1095,7 +1095,7 @@
      "value": 373304754,
      "shares": 714883,
      "since": "",
-     "price": 718.38
+     "price": 722.32
     },
     {
      "ticker": "GOOGL",
@@ -1105,7 +1105,7 @@
      "value": 332974818,
      "shares": 967725,
      "since": "",
-     "price": 287.75
+     "price": 284.55
     },
     {
      "ticker": "NXT",
@@ -1115,7 +1115,7 @@
      "value": 326508776,
      "shares": 4189770,
      "since": "",
-     "price": 71.91
+     "price": 71.56
     },
     {
      "ticker": "APP",
@@ -1125,7 +1125,7 @@
      "value": 241495740,
      "shares": 831511,
      "since": "",
-     "price": 389.04
+     "price": 433.38
     },
     {
      "ticker": "GEV",
@@ -1135,7 +1135,7 @@
      "value": 169425793,
      "shares": 178251,
      "since": "",
-     "price": 731.42
+     "price": 739.55
     },
     {
      "ticker": "MSCI",
@@ -1145,7 +1145,7 @@
      "value": 27697359,
      "shares": 51419,
      "since": "",
-     "price": 659.6
+     "price": 665.2
     }
    ],
    "trades": [
@@ -1273,7 +1273,7 @@
      "value": 932781000,
      "shares": 3743854,
      "since": "",
-     "price": 255.26
+     "price": 259.43
     },
     {
      "ticker": "ELV",
@@ -1283,7 +1283,7 @@
      "value": 495805000,
      "shares": 1275154,
      "since": "",
-     "price": 384.33
+     "price": 383.02
     },
     {
      "ticker": "QSR",
@@ -1293,7 +1293,7 @@
      "value": 480104000,
      "shares": 6753112,
      "since": "",
-     "price": 80.25
+     "price": 79.37
     },
     {
      "ticker": "GPC",
@@ -1303,7 +1303,7 @@
      "value": 389540000,
      "shares": 3097978,
      "since": "",
-     "price": 124.66
+     "price": 124.22
     },
     {
      "ticker": "FERG",
@@ -1313,7 +1313,7 @@
      "value": 349868000,
      "shares": 1571594,
      "since": "",
-     "price": 253.37
+     "price": 258.29
     },
     {
      "ticker": "GOOG",
@@ -1323,7 +1323,7 @@
      "value": 323679000,
      "shares": 949931,
      "since": "",
-     "price": 283.98
+     "price": 280.06
     },
     {
      "ticker": "WCC",
@@ -1333,7 +1333,7 @@
      "value": 258374000,
      "shares": 718523,
      "since": "",
-     "price": 309
+     "price": 311.5
     },
     {
      "ticker": "V",
@@ -1343,7 +1343,7 @@
      "value": 252018000,
      "shares": 701355,
      "since": "",
-     "price": 433.56
+     "price": 437.47
     },
     {
      "ticker": "UNP",
@@ -1353,7 +1353,7 @@
      "value": 216451000,
      "shares": 795395,
      "since": "",
-     "price": 299.25
+     "price": 294
     },
     {
      "ticker": "AON",
@@ -1363,7 +1363,7 @@
      "value": 186759000,
      "shares": 674779,
      "since": "",
-     "price": 337.24
+     "price": 336.02
     },
     {
      "ticker": "CME",
@@ -1373,7 +1373,7 @@
      "value": 179570000,
      "shares": 685435,
      "since": "",
-     "price": 320.22
+     "price": 322.59
     },
     {
      "ticker": "HONA",
@@ -1383,7 +1383,7 @@
      "value": 175426000,
      "shares": 1132000,
      "since": "",
-     "price": 163.38
+     "price": 164.95
     },
     {
      "ticker": "HLF",
@@ -1393,7 +1393,7 @@
      "value": 124452000,
      "shares": 10259844,
      "since": "",
-     "price": 18.73
+     "price": 18.8
     },
     {
      "ticker": "GDS",
@@ -1403,7 +1403,7 @@
      "value": 117731000,
      "shares": 3769818,
      "since": "",
-     "price": 13.04
+     "price": 13.09
     },
     {
      "ticker": "SITE",
@@ -1413,7 +1413,7 @@
      "value": 112436000,
      "shares": 1245000,
      "since": "",
-     "price": 118.26
+     "price": 117.61
     },
     {
      "ticker": "COLD",
@@ -1423,7 +1423,7 @@
      "value": 95487000,
      "shares": 6830230,
      "since": "",
-     "price": 16
+     "price": 15.67
     },
     {
      "ticker": "EXP",
@@ -1433,7 +1433,7 @@
      "value": 90771000,
      "shares": 530763,
      "since": "",
-     "price": 184.18
+     "price": 181.97
     },
     {
      "ticker": "MOH",
@@ -1443,7 +1443,7 @@
      "value": 85021000,
      "shares": 449609,
      "since": "",
-     "price": 212.14
+     "price": 208
     },
     {
      "ticker": "",
@@ -1463,7 +1463,7 @@
      "value": 77058000,
      "shares": 4880188,
      "since": "",
-     "price": 16.23
+     "price": 15.91
     },
     {
      "ticker": "PS",
@@ -1473,7 +1473,7 @@
      "value": 21928000,
      "shares": 392000,
      "since": "",
-     "price": 35.82
+     "price": 34.04
     }
    ],
    "trades": [
@@ -1601,7 +1601,7 @@
      "value": 1331387500,
      "shares": 1250000,
      "since": "",
-     "price": 678.12
+     "price": 665.15
     },
     {
      "ticker": "AMZN",
@@ -1611,7 +1611,7 @@
      "value": 1114946250,
      "shares": 4475000,
      "since": "",
-     "price": 255.26
+     "price": 259.43
     },
     {
      "ticker": "TSM",
@@ -1621,7 +1621,7 @@
      "value": 718499250,
      "shares": 1575000,
      "since": "",
-     "price": 340.8
+     "price": 337.64
     },
     {
      "ticker": "SPCX",
@@ -1631,7 +1631,7 @@
      "value": 556547062,
      "shares": 3883329,
      "since": "",
-     "price": 128.2
+     "price": 135.125
     },
     {
      "ticker": "UBER",
@@ -1641,7 +1641,7 @@
      "value": 501150650,
      "shares": 7315000,
      "since": "",
-     "price": 63.86
+     "price": 62.38
     },
     {
      "ticker": "NVDA",
@@ -1651,7 +1651,7 @@
      "value": 456760000,
      "shares": 2000000,
      "since": "",
-     "price": 130.87
+     "price": 129.86
     },
     {
      "ticker": "EWY",
@@ -1661,7 +1661,7 @@
      "value": 384961914,
      "shares": 2106149,
      "since": "",
-     "price": 144.15
+     "price": 146.53
     },
     {
      "ticker": "META",
@@ -1671,7 +1671,7 @@
      "value": 380719500,
      "shares": 525000,
      "since": "",
-     "price": 650.6
+     "price": 660.62
     },
     {
      "ticker": "GOOG",
@@ -1681,7 +1681,7 @@
      "value": 340740000,
      "shares": 1000000,
      "since": "",
-     "price": 283.98
+     "price": 280.06
     },
     {
      "ticker": "VST",
@@ -1691,7 +1691,7 @@
      "value": 292647881,
      "shares": 2115272,
      "since": "",
-     "price": 129.21
+     "price": 131.05
     },
     {
      "ticker": "LRCX",
@@ -1701,7 +1701,7 @@
      "value": 205318750,
      "shares": 625000,
      "since": "",
-     "price": 190.42
+     "price": 188.965
     },
     {
      "ticker": "BABA",
@@ -1711,7 +1711,7 @@
      "value": 198949000,
      "shares": 1850000,
      "since": "",
-     "price": 86.44
+     "price": 86.95
     },
     {
      "ticker": "ORCL",
@@ -1721,7 +1721,7 @@
      "value": 172164864,
      "shares": 1253932,
      "since": "",
-     "price": 94.8
+     "price": 97.18
     },
     {
      "ticker": "BA",
@@ -1731,7 +1731,7 @@
      "value": 141398000,
      "shares": 760000,
      "since": "",
-     "price": 164.99
+     "price": 163.92
     },
     {
      "ticker": "NRG",
@@ -1741,7 +1741,7 @@
      "value": 136301250,
      "shares": 1425000,
      "since": "",
-     "price": 98.69
+     "price": 97.07
     },
     {
      "ticker": "ASML",
@@ -1751,7 +1751,7 @@
      "value": 117758550,
      "shares": 65000,
      "since": "",
-     "price": 1333.57
+     "price": 1329.57
     },
     {
      "ticker": "AMAT",
@@ -1761,7 +1761,7 @@
      "value": 115060500,
      "shares": 225000,
      "since": "",
-     "price": 312.06
+     "price": 316.38
     },
     {
      "ticker": "CRWV",
@@ -1771,7 +1771,7 @@
      "value": 105850800,
      "shares": 1215000,
      "since": "",
-     "price": 45.23
+     "price": 44.87
     },
     {
      "ticker": "BIDU",
@@ -1781,7 +1781,7 @@
      "value": 95557000,
      "shares": 1100000,
      "since": "",
-     "price": 63.82
+     "price": 62.67
     },
     {
      "ticker": "MOD",
@@ -1791,7 +1791,7 @@
      "value": 52969925,
      "shares": 282959,
      "since": "",
-     "price": 189.06
+     "price": 204.57
     },
     {
      "ticker": "AAL",
@@ -1801,7 +1801,7 @@
      "value": 52523176,
      "shares": 3928435,
      "since": "",
-     "price": 11.72
+     "price": 11.54
     },
     {
      "ticker": "PCG",
@@ -1811,7 +1811,7 @@
      "value": 30931250,
      "shares": 2525000,
      "since": "",
-     "price": 14.36
+     "price": 14.3
     },
     {
      "ticker": "ET",
@@ -1821,7 +1821,7 @@
      "value": 29601957,
      "shares": 1497317,
      "since": "",
-     "price": 18.89
+     "price": 19.05
     },
     {
      "ticker": "MPLX",
@@ -1831,7 +1831,7 @@
      "value": 26883564,
      "shares": 477336,
      "since": "",
-     "price": 57.03
+     "price": 59.09
     }
    ],
    "trades": [
@@ -1959,7 +1959,7 @@
      "value": 524260745,
      "shares": 20329874,
      "since": "",
-     "price": 36.75
+     "price": 37.53
     },
     {
      "ticker": "EXE",
@@ -1969,7 +1969,7 @@
      "value": 477605527,
      "shares": 5237477,
      "since": "",
-     "price": 83.54
+     "price": 83.82
     },
     {
      "ticker": "GTX",
@@ -1979,7 +1979,7 @@
      "value": 275160183,
      "shares": 7594816,
      "since": "",
-     "price": 22.21
+     "price": 21.21
     },
     {
      "ticker": "AU",
@@ -1989,7 +1989,7 @@
      "value": 257156751,
      "shares": 3179092,
      "since": "",
-     "price": 81.83
+     "price": 80.85
     },
     {
      "ticker": "INDV",
@@ -1999,7 +1999,7 @@
      "value": 251399508,
      "shares": 6127212,
      "since": "",
-     "price": 30.31
+     "price": 30.12
     },
     {
      "ticker": "TDS",
@@ -2009,7 +2009,7 @@
      "value": 195520314,
      "shares": 5282905,
      "since": "",
-     "price": 34.67
+     "price": 34.64
     },
     {
      "ticker": "VNOM",
@@ -2019,7 +2019,7 @@
      "value": 160756716,
      "shares": 3791432,
      "since": "",
-     "price": 42.24
+     "price": 42.21
     },
     {
      "ticker": "CORZ",
@@ -2029,7 +2029,7 @@
      "value": 127788987,
      "shares": 4993708,
      "since": "",
-     "price": 11.22
+     "price": 11.13
     },
     {
      "ticker": "TLN",
@@ -2039,7 +2039,7 @@
      "value": 127235018,
      "shares": 331117,
      "since": "",
-     "price": 368.77
+     "price": 365.52
     },
     {
      "ticker": "B",
@@ -2049,7 +2049,7 @@
      "value": 117759575,
      "shares": 3206087,
      "since": "",
-     "price": 36.55
+     "price": 36.02
     },
     {
      "ticker": "ITUB",
@@ -2059,7 +2059,7 @@
      "value": 97857531,
      "shares": 11977665,
      "since": "",
-     "price": 6.99
+     "price": 6.8
     },
     {
      "ticker": "LBTYK",
@@ -2069,7 +2069,7 @@
      "value": 97227041,
      "shares": 8551191,
      "since": "",
-     "price": 10.79
+     "price": 11.23
     },
     {
      "ticker": "OCSL",
@@ -2079,7 +2079,7 @@
      "value": 93994056,
      "shares": 7872199,
      "since": "",
-     "price": 11.54
+     "price": 11.31
     },
     {
      "ticker": "FCX",
@@ -2089,7 +2089,7 @@
      "value": 75538562,
      "shares": 1201122,
      "since": "",
-     "price": 52.54
+     "price": 52.81
     },
     {
      "ticker": "AERO",
@@ -2099,7 +2099,7 @@
      "value": 71436348,
      "shares": 3968686,
      "since": "",
-     "price": 16.23
+     "price": 15.91
     },
     {
      "ticker": "KRC",
@@ -2109,7 +2109,7 @@
      "value": 69319912,
      "shares": 1850011,
      "since": "",
-     "price": 34.27
+     "price": 33.66
     },
     {
      "ticker": "SE",
@@ -2119,7 +2119,7 @@
      "value": 60894502,
      "shares": 635443,
      "since": "",
-     "price": 70.66
+     "price": 73.4
     },
     {
      "ticker": "LILAK",
@@ -2129,7 +2129,7 @@
      "value": 58885256,
      "shares": 7559083,
      "since": "",
-     "price": 10.2
+     "price": 10.24
     },
     {
      "ticker": "BLCO",
@@ -2139,7 +2139,7 @@
      "value": 56983655,
      "shares": 3441042,
      "since": "",
-     "price": 20.74
+     "price": 20.49
     },
     {
      "ticker": "VSAT",
@@ -2149,7 +2149,7 @@
      "value": 56605446,
      "shares": 630280,
      "since": "",
-     "price": 71.58
+     "price": 72.39
     },
     {
      "ticker": "",
@@ -2169,7 +2169,7 @@
      "value": 51847704,
      "shares": 1925992,
      "since": "",
-     "price": 16.94
+     "price": 16.46
     },
     {
      "ticker": "XP",
@@ -2179,7 +2179,7 @@
      "value": 50679314,
      "shares": 3116809,
      "since": "",
-     "price": 15.61
+     "price": 15.07
     },
     {
      "ticker": "YPF",
@@ -2189,7 +2189,7 @@
      "value": 45076502,
      "shares": 991346,
      "since": "",
-     "price": 32.55
+     "price": 32.56
     },
     {
      "ticker": "TAC",
@@ -2199,7 +2199,7 @@
      "value": 41487224,
      "shares": 3000000,
      "since": "",
-     "price": 14.5
+     "price": 14.33
     }
    ],
    "trades": [
@@ -2327,7 +2327,7 @@
      "value": 916661615,
      "shares": 11761119,
      "since": "",
-     "price": 86.68
+     "price": 89.15
     },
     {
      "ticker": "GOOGL",
@@ -2337,7 +2337,7 @@
      "value": 875098664,
      "shares": 2543300,
      "since": "",
-     "price": 287.75
+     "price": 284.55
     },
     {
      "ticker": "GOOG",
@@ -2347,7 +2347,7 @@
      "value": 835255962,
      "shares": 2451300,
      "since": "",
-     "price": 283.98
+     "price": 280.06
     },
     {
      "ticker": "BRK.B",
@@ -2357,7 +2357,7 @@
      "value": 551886948,
      "shares": 1108318,
      "since": "",
-     "price": 576.28
+     "price": 577.37
     },
     {
      "ticker": "EWBC",
@@ -2367,7 +2367,7 @@
      "value": 344073179,
      "shares": 2776351,
      "since": "",
-     "price": 117.54
+     "price": 118.51
     },
     {
      "ticker": "TME",
@@ -2377,7 +2377,7 @@
      "value": 117558000,
      "shares": 14824464,
      "since": "",
-     "price": 10.03
+     "price": 10.1
     },
     {
      "ticker": "CROX",
@@ -2387,7 +2387,7 @@
      "value": 104064880,
      "shares": 887093,
      "since": "",
-     "price": 156.98
+     "price": 157.34
     },
     {
      "ticker": "AAPL",
@@ -2397,7 +2397,7 @@
      "value": 36832012,
      "shares": 110600,
      "since": "",
-     "price": 349.46
+     "price": 354.05
     }
    ],
    "trades": [
@@ -2441,7 +2441,7 @@
      "value": 4447740626,
      "shares": 658924537,
      "since": "",
-     "price": 2.375
+     "price": 2.62
     },
     {
      "ticker": "CVI",
@@ -2451,7 +2451,7 @@
      "value": 3630583606,
      "shares": 71201875,
      "since": "",
-     "price": 30.07
+     "price": 29.04
     },
     {
      "ticker": "UAN",
@@ -2461,7 +2461,7 @@
      "value": 515453836,
      "shares": 4164274,
      "since": "",
-     "price": 99.31
+     "price": 98.96
     },
     {
      "ticker": "CTRI",
@@ -2471,7 +2471,7 @@
      "value": 287294322,
      "shares": 14336044,
      "since": "",
-     "price": 19.71
+     "price": 19.62
     },
     {
      "ticker": "IFF",
@@ -2481,7 +2481,7 @@
      "value": 249916413,
      "shares": 2993728,
      "since": "",
-     "price": 84.95
+     "price": 82.44
     },
     {
      "ticker": "CZR",
@@ -2491,7 +2491,7 @@
      "value": 72349232,
      "shares": 2440109,
      "since": "",
-     "price": 29.45
+     "price": 29.55
     },
     {
      "ticker": "MNRO",
@@ -2501,7 +2501,7 @@
      "value": 71049236,
      "shares": 5078573,
      "since": "",
-     "price": 6.5
+     "price": 6.4
     },
     {
      "ticker": "SD",
@@ -2511,7 +2511,7 @@
      "value": 68561946,
      "shares": 5082427,
      "since": "",
-     "price": 12.12
+     "price": 12.15
     },
     {
      "ticker": "ECHO",
@@ -2521,7 +2521,7 @@
      "value": 44705000,
      "shares": 500000,
      "since": "",
-     "price": 92.55
+     "price": 94.93
     },
     {
      "ticker": "BLCO",
@@ -2531,7 +2531,7 @@
      "value": 40427700,
      "shares": 2378100,
      "since": "",
-     "price": 20.74
+     "price": 20.49
     }
    ],
    "trades": [
